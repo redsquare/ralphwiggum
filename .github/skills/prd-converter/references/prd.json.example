@@ -1,0 +1,52 @@
+{
+  "project": "ExampleApp",
+  "branchName": "ralph/example-feature",
+  "description": "Example feature showing Ralph workflow structure",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Add example database table",
+      "description": "As a developer, I need a database table to store example data.",
+      "acceptanceCriteria": [
+        "Create migration file for example_table",
+        "Table has id, name, created_at columns",
+        "Migration runs successfully",
+        "Typecheck passes"
+      ],
+      "priority": 1,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-002",
+      "title": "Add API endpoint for examples",
+      "description": "As a developer, I want an API endpoint to fetch examples.",
+      "acceptanceCriteria": [
+        "Create GET /api/examples endpoint",
+        "Returns JSON array of examples",
+        "Handles empty state gracefully",
+        "Typecheck passes",
+        "Tests pass"
+      ],
+      "priority": 2,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-003",
+      "title": "Display examples in UI",
+      "description": "As a user, I want to see a list of examples on the page.",
+      "acceptanceCriteria": [
+        "Create ExampleList component",
+        "Fetches from /api/examples",
+        "Displays name for each example",
+        "Shows loading state",
+        "Typecheck passes",
+        "Verify in browser"
+      ],
+      "priority": 3,
+      "passes": false,
+      "notes": ""
+    }
+  ]
+}

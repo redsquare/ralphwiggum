@@ -1,0 +1,46 @@
+# Progress Log Example
+
+This is what a `plans/progress.txt` file looks like after several iterations.
+
+---
+
+# Ralph Progress Log
+Started: 2026-01-18
+
+## Codebase Patterns
+_(Reusable patterns discovered during development)_
+
+- Use TypeScript strict mode for all new files
+- API routes follow pattern: `/api/[resource]/[action]`
+- Database queries use Prisma client, never raw SQL
+- UI components stored in `src/components/[feature]/`
+
+---
+
+## 2026-01-18 - US-001
+- Implemented: Added users table to database schema
+- Files: prisma/schema.prisma, prisma/migrations/001_add_users.sql
+- **Learnings:**
+  - Always run `prisma generate` after schema changes
+  - Migration files must be in chronological order
+  - Use `VARCHAR(255)` for email fields
+
+---
+
+## 2026-01-18 - US-002
+- Implemented: Created GET /api/users endpoint
+- Files: src/app/api/users/route.ts
+- **Learnings:**
+  - Next.js App Router uses route.ts for API routes
+  - Must export named functions (GET, POST, etc.)
+  - Return NextResponse.json() for JSON responses
+
+---
+
+## 2026-01-18 - US-003
+- Implemented: UserList component displays users from API
+- Files: src/components/users/UserList.tsx
+- **Learnings:**
+  - Use 'use client' directive for components with hooks
+  - Handle loading and error states explicitly
+  - Verified in browser - list renders correctly

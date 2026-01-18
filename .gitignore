@@ -1,0 +1,3 @@
+# Ralph session logs - contains full execution output with errors
+plans/queue/*/session.txt
+plans/completed/*/session.txt
